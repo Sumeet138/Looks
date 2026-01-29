@@ -1,0 +1,17 @@
+{
+  "name": "tryon-backend",
+  "version": "1.0.0",
+  "description": "Virtual Try-On SaaS Backend — REST API for Chrome extension + web app",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
